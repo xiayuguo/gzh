@@ -22,7 +22,7 @@
 - **三种写作输入模式**：
   - **Markdown 直出模式**：`--md post.md` 内置 3 套干净微信排版主题（`clean` 极简 / `geek` 极客蓝 / `warm` 暖色阅读），支持 YAML Frontmatter、GFM 表格/代码块与 `--css` 自定义样式（兼容 `doocs/md`、`mdnice` 样式表）；
   - **独立 HTML 模式**：`--html post.html --cover cover.png --title "标题"`；
-  - **目录同步模式**（兼容 `geek-wechat-article`）：`--dir` 配合 `.wechat-draft.json` 身份绑定 + 原子锁 + 远端冲突检测 + 写后回读核对。
+  - **目录同步模式**：`--dir` 配合 `.wechat-draft.json` 身份绑定 + 原子锁 + 远端冲突检测 + 写后回读核对。
 - **多账号 `--profile` 管理**：支持 `~/.config/gzh/profiles.json`（`0600` 权限）保存多个公众号矩阵，命令行随时 `--profile <名>` 切换，MCP 也支持跨账号调用；目录同步自带防串号拦截。
 - **原生解决 IP 白名单痛点**：支持 `WECHAT_TOKEN_URL`（仅中转不到 1KB 的 `stable_token` 请求，大图与正文直连微信）、`WECHAT_API_BASE` 和 `WECHAT_HTTP_PROXY` / `HTTPS_PROXY`。
 
